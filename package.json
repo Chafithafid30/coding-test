@@ -1,0 +1,17 @@
+{
+  "name": "mini-coding-test",
+  "version": "1.0.0",
+  "description": "Mini coding test: reverse number formatter and Jakarta weather forecast.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "number": "node src/printNumbers.js",
+    "weather": "node src/printWeatherForecast.js",
+    "verify:key": "node src/verifyOpenWeatherKey.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
